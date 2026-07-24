@@ -1,0 +1,1175 @@
+/* ===========================
+   GOOGLE FONTS
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+/* ===========================
+   RESET
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    color:#333;
+    background:#fff;
+    line-height:1.6;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+a{
+    text-decoration:none;
+}
+
+ul{
+    list-style:none;
+}
+
+/* ===========================
+   LIVE BANNER
+=========================== */
+
+.live-banner{
+    background:#d62828;
+    color:#fff;
+    text-align:center;
+    padding:12px;
+    font-size:15px;
+    font-weight:600;
+}
+
+.live-banner a{
+    color:#fff;
+    margin-left:8px;
+    transition:.3s;
+}
+
+.live-banner a:hover{
+    text-decoration:underline;
+}
+
+/* ===========================
+   NAVIGATION
+=========================== */
+
+header{
+    width:100%;
+    background:#fff;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+}
+
+.navbar{
+
+    max-width:1200px;
+    margin:auto;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:15px 25px;
+}
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+
+    width:70px;
+}
+
+.logo h2{
+
+    font-family:'Playfair Display',serif;
+    color:#0A2540;
+    font-size:28px;
+}
+
+.logo span{
+
+    color:#D4AF37;
+    font-style:italic;
+    font-weight:600;
+}
+
+.logo p{
+
+    font-size:12px;
+    color:#666;
+}
+
+.navbar ul{
+
+    display:flex;
+    gap:35px;
+}
+
+.navbar ul li a{
+
+    color:#0A2540;
+    font-weight:600;
+    transition:.3s;
+}
+
+.navbar ul li a:hover{
+
+    color:#D4AF37;
+}
+
+/* ===========================
+   HERO
+=========================== */
+
+.hero{
+
+    height:90vh;
+
+    background:
+        linear-gradient(rgba(10,37,64,.70),rgba(10,37,64,.70)),
+        url("../images/hero.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    color:white;
+}
+
+.overlay{
+
+    max-width:850px;
+    padding:20px;
+}
+
+.overlay h1{
+
+    font-size:70px;
+    font-family:'Playfair Display',serif;
+    margin-bottom:15px;
+}
+
+.overlay h3{
+
+    font-size:30px;
+    margin-bottom:20px;
+    font-weight:500;
+}
+
+.overlay p{
+
+    font-size:20px;
+    margin-bottom:40px;
+}
+
+.buttons{
+
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.gold{
+
+    background:#D4AF37;
+    color:#0A2540;
+    padding:16px 34px;
+    border-radius:8px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.gold:hover{
+
+    transform:translateY(-3px);
+    background:#f2c94c;
+}
+
+.white{
+
+    background:white;
+    color:#0A2540;
+    padding:16px 34px;
+    border-radius:8px;
+    font-weight:700;
+    transition:.3s;
+}
+
+.white:hover{
+
+    transform:translateY(-3px);
+}
+
+/* ===========================
+   LIVE LINKS
+=========================== */
+
+.live-links{
+
+    padding:80px 20px;
+    text-align:center;
+    background:#f8f9fb;
+}
+
+.live-links h2{
+
+    font-size:40px;
+    color:#0A2540;
+    font-family:'Playfair Display',serif;
+    margin-bottom:15px;
+}
+
+.live-links p{
+
+    color:#666;
+    margin-bottom:50px;
+    font-size:18px;
+}
+
+.cards{
+
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:30px;
+}
+
+.card{
+
+    background:#fff;
+    padding:40px 20px;
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+    transition:.35s;
+}
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+.card i{
+
+    font-size:50px;
+    color:#D4AF37;
+    margin-bottom:20px;
+}
+
+.card h3{
+
+    color:#0A2540;
+}
+
+/* ===========================
+   SERVICE TIMES
+=========================== */
+
+.services{
+
+    padding:90px 20px;
+    text-align:center;
+}
+
+.services h2{
+
+    font-family:'Playfair Display',serif;
+    font-size:42px;
+    color:#0A2540;
+    margin-bottom:50px;
+}
+
+.service-grid{
+
+    max-width:1100px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+
+    gap:25px;
+}
+
+.service-box{
+
+    background:#0A2540;
+
+    color:white;
+
+    padding:40px 20px;
+
+    border-radius:15px;
+
+    transition:.3s;
+}
+
+.service-box:hover{
+
+    transform:translateY(-8px);
+}
+
+.service-box h3{
+
+    color:#D4AF37;
+    margin-bottom:15px;
+}
+
+/* ===========================
+   ABOUT SECTION
+=========================== */
+
+.about{
+
+    background:#f5f5f5;
+    padding:100px 20px;
+}
+
+.about-text{
+
+    max-width:900px;
+    margin:auto;
+    text-align:center;
+}
+
+.about h2{
+
+    font-family:'Playfair Display',serif;
+    font-size:42px;
+    color:#0A2540;
+    margin-bottom:30px;
+}
+
+.about p{
+
+    margin-bottom:20px;
+    color:#555;
+    font-size:18px;
+}
+
+.about a{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    background:#D4AF37;
+
+    color:#0A2540;
+
+    padding:15px 35px;
+
+    border-radius:8px;
+
+    font-weight:700;
+
+    transition:.3s;
+}
+
+.about a:hover{
+
+    background:#c59b1d;
+}
+
+/* ===========================
+   SOCIAL
+=========================== */
+
+.social{
+
+    padding:80px 20px;
+    text-align:center;
+}
+
+.social h2{
+
+    color:#0A2540;
+    font-size:40px;
+    margin-bottom:35px;
+    font-family:'Playfair Display',serif;
+}
+
+.social-icons{
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.social-icons a{
+
+    width:70px;
+    height:70px;
+
+    border-radius:50%;
+
+    background:#0A2540;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    color:white;
+
+    font-size:28px;
+
+    transition:.3s;
+}
+
+.social-icons a:hover{
+
+    background:#D4AF37;
+
+    color:#0A2540;
+
+    transform:scale(1.1);
+}
+
+/* ===========================
+   WHATSAPP
+=========================== */
+
+.whatsapp{
+
+    position:fixed;
+
+    bottom:25px;
+
+    right:25px;
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:50%;
+
+    background:#25D366;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+
+    font-size:34px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.25);
+
+    z-index:999;
+
+    transition:.3s;
+}
+
+.whatsapp:hover{
+
+    transform:scale(1.1);
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+footer{
+
+    background:#081a2d;
+
+    color:white;
+
+    text-align:center;
+
+    padding:50px 20px;
+}
+
+footer img{
+
+    width:90px;
+
+    margin:0 auto 20px;
+}
+
+footer h2{
+
+    font-family:'Playfair Display',serif;
+
+    margin-bottom:10px;
+}
+
+footer p{
+
+    color:#ddd;
+
+    margin:8px 0;
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+    .navbar{
+
+        flex-direction:column;
+
+        gap:20px;
+    }
+
+    .navbar ul{
+
+        flex-wrap:wrap;
+
+        justify-content:center;
+
+        gap:20px;
+    }
+
+    .overlay h1{
+
+        font-size:48px;
+    }
+
+    .overlay h3{
+
+        font-size:22px;
+    }
+
+    .overlay p{
+
+        font-size:17px;
+    }
+
+    .hero{
+
+        height:80vh;
+    }
+}
+
+/* WELCOME */
+
+.welcome{
+
+    padding:90px 20px;
+
+    background:white;
+
+    text-align:center;
+
+}
+
+.container{
+
+    max-width:900px;
+
+    margin:auto;
+
+}
+
+.section-tag{
+
+    display:inline-block;
+
+    background:#D4AF37;
+
+    color:#0A2540;
+
+    padding:8px 18px;
+
+    border-radius:30px;
+
+    font-size:13px;
+
+    font-weight:bold;
+
+    margin-bottom:20px;
+
+}
+
+.welcome h2{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:46px;
+
+    color:#0A2540;
+
+    margin-bottom:25px;
+
+}
+
+.welcome p{
+
+    font-size:18px;
+
+    color:#555;
+
+    margin-bottom:18px;
+
+    line-height:1.8;
+
+}
+
+/* ===========================
+LATEST MESSAGE
+=========================== */
+
+.latest-message{
+
+    padding:90px 20px;
+
+    background:#f8f9fb;
+
+}
+
+.latest-container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+
+    align-items:center;
+
+}
+
+.latest-text h2{
+
+    font-size:42px;
+
+    color:#0A2540;
+
+    font-family:'Playfair Display',serif;
+
+    margin:20px 0;
+
+}
+
+.latest-text p{
+
+    font-size:18px;
+
+    color:#555;
+
+    line-height:1.8;
+
+    margin-bottom:30px;
+
+}
+
+.watch-btn{
+
+    display:inline-block;
+
+    background:#D4AF37;
+
+    color:#0A2540;
+
+    padding:16px 32px;
+
+    border-radius:8px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.watch-btn:hover{
+
+    background:#c89f2d;
+
+    transform:translateY(-3px);
+
+}
+
+.latest-video iframe{
+
+    width:100%;
+
+    height:350px;
+
+    border-radius:12px;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+
+}
+
+@media(max-width:900px){
+
+    .latest-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+/* ===========================
+UPCOMING SERVICES
+=========================== */
+
+.upcoming-services{
+    padding:100px 20px;
+    background:#ffffff;
+}
+
+.upcoming-services h2{
+    text-align:center;
+    font-size:45px;
+    color:#0A2540;
+    font-family:'Playfair Display',serif;
+    margin:20px 0 60px;
+}
+
+.service-cards{
+    max-width:1200px;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.service-card{
+
+    background:#fff;
+
+    padding:45px 30px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+    transition:.35s;
+}
+
+.service-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+.service-card i{
+
+    font-size:55px;
+
+    color:#D4AF37;
+
+    margin-bottom:25px;
+}
+
+.service-card h3{
+
+    color:#0A2540;
+
+    margin-bottom:15px;
+}
+
+.service-card p{
+
+    color:#777;
+
+    margin-bottom:10px;
+}
+
+.service-card h4{
+
+    color:#D4AF37;
+
+    font-size:22px;
+}
+
+/* ===========================
+PRAYER
+=========================== */
+
+.prayer{
+
+    padding:100px 20px;
+
+    background:#0A2540;
+
+    color:white;
+
+    text-align:center;
+
+}
+
+.prayer-content{
+
+    max-width:850px;
+
+    margin:auto;
+
+}
+
+.prayer h2{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:48px;
+
+    margin:20px 0;
+
+}
+
+.prayer p{
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    color:#ddd;
+
+    margin-bottom:35px;
+
+}
+
+/* ===========================
+CONNECT
+=========================== */
+
+.connect{
+
+    padding:100px 20px;
+
+    background:#f8f9fb;
+
+    text-align:center;
+
+}
+
+.connect h2{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:46px;
+
+    color:#0A2540;
+
+    margin:20px 0;
+
+}
+
+.connect-text{
+
+    max-width:700px;
+
+    margin:0 auto 60px;
+
+    color:#666;
+
+    font-size:18px;
+
+}
+
+.connect-grid{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.connect-card{
+
+    background:white;
+
+    padding:40px 25px;
+
+    border-radius:18px;
+
+    text-align:center;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+    color:#333;
+
+}
+
+.connect-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 25px 40px rgba(0,0,0,.15);
+
+}
+
+.connect-card i{
+
+    font-size:55px;
+
+    color:#D4AF37;
+
+    margin-bottom:20px;
+
+}
+
+.connect-card h3{
+
+    color:#0A2540;
+
+    margin-bottom:12px;
+
+}
+
+.connect-card p{
+
+    color:#777;
+
+    font-size:15px;
+
+}
+
+/* ===========================
+FOOTER
+=========================== */
+
+footer{
+
+    background:#081a2d;
+
+    color:white;
+
+    padding:70px 20px 30px;
+
+}
+
+.footer-container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:40px;
+
+}
+
+.footer-container h3,
+.footer-container h4{
+
+    margin-bottom:20px;
+
+    color:#D4AF37;
+
+}
+
+.footer-container a{
+
+    display:block;
+
+    color:#ddd;
+
+    margin-bottom:10px;
+
+}
+
+.footer-container a:hover{
+
+    color:#D4AF37;
+
+}
+
+footer hr{
+
+    margin:50px 0 25px;
+
+    border:.5px solid rgba(255,255,255,.15);
+
+}
+
+.copyright{
+
+    text-align:center;
+
+    color:#bbb;
+
+}
+
+.give-btn{
+
+    background:#D4AF37;
+
+    color:#0A2540 !important;
+
+    padding:10px 22px;
+
+    border-radius:6px;
+
+    font-weight:700;
+
+}
+
+.give-btn:hover{
+
+    background:#f2c94c;
+
+}
+
+/* ===========================
+CONTACT PAGE
+=========================== */
+
+.contact-section{
+
+padding:100px 20px;
+
+background:#f8f9fb;
+
+}
+
+.contact-grid{
+
+max-width:1200px;
+
+margin:auto;
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:60px;
+
+}
+
+.contact-info h2,
+.contact-form h2{
+
+font-family:'Playfair Display',serif;
+
+color:#0A2540;
+
+margin-bottom:25px;
+
+}
+
+.contact-info p{
+
+margin:18px 0;
+
+color:#555;
+
+font-size:17px;
+
+}
+
+.contact-info i{
+
+color:#D4AF37;
+
+margin-right:10px;
+
+}
+
+.contact-social{
+
+display:flex;
+
+gap:20px;
+
+margin-top:25px;
+
+}
+
+.contact-social a{
+
+font-size:28px;
+
+color:#0A2540;
+
+transition:.3s;
+
+}
+
+.contact-social a:hover{
+
+color:#D4AF37;
+
+}
+
+.contact-form form{
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.contact-form input,
+.contact-form textarea{
+
+padding:15px;
+
+border:1px solid #ddd;
+
+border-radius:8px;
+
+font-size:16px;
+
+}
+
+.contact-form textarea{
+
+resize:vertical;
+
+}
+
+@media(max-width:900px){
+
+.contact-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
