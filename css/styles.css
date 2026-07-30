@@ -93,8 +93,10 @@ header{
 }
 
 .logo img{
-
     width:70px;
+    height:70px;
+    object-fit:contain;
+    background:transparent;
 }
 
 .logo h2{
@@ -117,6 +119,23 @@ header{
     color:#666;
 }
 
+.logo img{
+
+width:78px;
+height:78px;
+
+object-fit:contain;
+
+padding:4px;
+
+background:white;
+
+border-radius:12px;
+
+box-shadow:0 6px 20px rgba(0,0,0,.12);
+
+}
+
 .navbar ul{
 
     display:flex;
@@ -127,12 +146,98 @@ header{
 
     color:#0A2540;
     font-weight:600;
+}
+
+.navbar ul li a{
+
+    position:relative;
+
     transition:.3s;
+
+}
+
+.navbar ul li a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-6px;
+
+    width:0;
+
+    height:2px;
+
+    background:#D4AF37;
+
+    transition:.3s;
+
 }
 
 .navbar ul li a:hover{
 
     color:#D4AF37;
+
+}
+
+.navbar ul li a:hover::after{
+
+    width:100%;
+
+}
+
+/* ===========================
+ACTIVE NAVIGATION
+=========================== */
+
+.nav-links a.active,
+.navbar ul li a.active{
+
+    color:#D4AF37;
+
+    position:relative;
+
+}
+
+.nav-links a.active::after,
+.navbar ul li a.active::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:100%;
+
+    height:3px;
+
+    background:#D4AF37;
+
+    border-radius:10px;
+
+}
+
+.nav-links{
+
+    transition:.35s ease;
+
+}
+
+.nav-links{
+
+display:flex;
+
+overflow:hidden;
+
+max-height:500px;
+
+opacity:1;
+
 }
 
 /* ===========================
@@ -1173,3 +1278,800 @@ grid-template-columns:1fr;
 }
 
 }
+.service-box img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+.give-section{
+
+    padding:100px 20px;
+
+    background:#ffffff;
+
+}
+
+.give-grid{
+
+    max-width:1100px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:50px;
+
+    align-items:center;
+
+}
+
+.bank-card{
+
+    background:#f8f9fb;
+
+    padding:40px;
+
+    border-radius:15px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+.bank-card h3{
+
+    color:#0A2540;
+
+    margin-bottom:20px;
+
+}
+
+.bank-card p{
+
+    margin:15px 0;
+
+    line-height:1.7;
+
+}
+
+.give-grid img{
+
+    width:100%;
+
+    border-radius:15px;
+
+}
+
+@media(max-width:900px){
+
+    .give-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+/*=========================
+GIVE PAGE
+=========================*/
+
+.give-page{
+
+padding:100px 20px;
+
+background:#f8f9fb;
+
+}
+
+.give-intro{
+
+max-width:800px;
+
+margin:auto;
+
+text-align:center;
+
+margin-bottom:60px;
+
+}
+
+.give-intro h2{
+
+font-size:48px;
+
+font-family:'Playfair Display',serif;
+
+color:#0A2540;
+
+margin:20px 0;
+
+}
+
+.give-intro p{
+
+color:#555;
+
+line-height:1.8;
+
+}
+
+.donation-card{
+
+max-width:700px;
+
+margin:0 auto 70px;
+
+background:white;
+
+padding:50px;
+
+border-radius:18px;
+
+box-shadow:0 20px 45px rgba(0,0,0,.08);
+
+text-align:center;
+
+}
+
+.donation-card h3{
+
+font-size:30px;
+
+color:#0A2540;
+
+margin-bottom:20px;
+
+}
+
+.donation-card hr{
+
+margin:25px 0;
+
+}
+
+.donation-card p{
+
+margin:22px 0;
+
+line-height:1.8;
+
+font-size:18px;
+
+}
+
+.scripture{
+
+max-width:850px;
+
+margin:auto;
+
+text-align:center;
+
+}
+
+.scripture i{
+
+font-size:50px;
+
+color:#D4AF37;
+
+margin-bottom:25px;
+
+}
+
+.scripture h3{
+
+font-size:34px;
+
+font-family:'Playfair Display',serif;
+
+color:#0A2540;
+
+margin-bottom:20px;
+
+}
+
+.scripture p{
+
+font-style:italic;
+
+font-size:20px;
+
+line-height:1.8;
+
+color:#555;
+
+}
+
+.communion-card img{
+
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:12px;
+margin-bottom:20px;
+
+}
+
+.blessing i{
+
+font-size:42px;
+
+color:#D4AF37;
+
+margin-bottom:20px;
+
+display:block;
+
+}
+
+.gallery{
+
+    padding:100px 20px;
+
+    background:#f8f9fb;
+
+    text-align:center;
+
+}
+
+.gallery h2{
+
+    font-family:'Playfair Display',serif;
+
+    color:#0A2540;
+
+    font-size:42px;
+
+    margin:20px 0 50px;
+
+}
+
+.gallery-grid{
+
+    max-width:1100px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(350px,1fr));
+
+    gap:30px;
+
+}
+
+.gallery-item{
+
+    overflow:hidden;
+
+    border-radius:18px;
+
+    box-shadow:0 18px 35px rgba(0,0,0,.12);
+
+}
+
+.gallery-item img{
+
+    width:100%;
+
+    height:420px;
+
+    object-fit:cover;
+
+    display:block;
+
+    transition:.4s;
+
+}
+
+.gallery-item img:hover{
+
+    transform:scale(1.05);
+
+}
+
+/*=========================
+ABOUT INTRO
+=========================*/
+
+.about-intro{
+
+    padding:100px 20px;
+
+    background:#ffffff;
+
+}
+
+.about-intro-container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:60px;
+
+    align-items:center;
+
+}
+
+.about-image img{
+
+    width:100%;
+
+    height:500px;
+
+    object-fit:cover;
+
+    border-radius:18px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+
+}
+
+.about-content h2{
+
+    font-family:'Playfair Display',serif;
+
+    font-size:48px;
+
+    color:#0A2540;
+
+    margin:20px 0;
+
+}
+
+.about-content p{
+
+    color:#555;
+
+    line-height:1.9;
+
+    margin-bottom:20px;
+
+    font-size:18px;
+
+}
+
+@media(max-width:900px){
+
+.about-intro-container{
+
+grid-template-columns:1fr;
+
+}
+
+.about-image{
+
+order:-1;
+
+}
+
+}
+
+/*=========================
+FOOTER SOCIAL ICONS
+=========================*/
+
+.footer-social{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:25px;
+
+    flex-wrap:wrap;
+
+}
+
+.footer-social a{
+
+    width:42px;
+
+    height:42px;
+
+    background:#0A2540;
+
+    color:white;
+
+    border-radius:50%;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    transition:.3s;
+
+    font-size:18px;
+
+}
+
+.footer-social a:hover{
+
+    background:#D4AF37;
+
+    color:#0A2540;
+
+    transform:translateY(-4px);
+
+}
+
+
+/*=========================
+DEVELOPER CREDIT
+=========================*/
+
+.developer{
+
+    text-align:center;
+
+    margin-top:18px;
+
+    color:#bbb;
+
+    font-size:14px;
+
+}
+
+.developer a{
+
+    color:#D4AF37;
+
+    font-weight:600;
+
+}
+
+.developer a:hover{
+
+    color:white;
+
+}
+
+/* ===========================
+HAMBURGER MENU
+=========================== */
+
+.menu-toggle{
+
+    display:none;
+
+    font-size:30px;
+
+    color:#0A2540;
+
+    cursor:pointer;
+
+}
+
+.nav-links{
+
+    display:flex;
+
+    gap:35px;
+
+    align-items:center;
+
+}
+
+/* ======================================
+RESPONSIVE DESIGN
+====================================== */
+
+/* Tablets */
+@media (max-width:992px){
+
+.navbar{
+
+padding:15px;
+
+}
+
+.logo h2{
+
+font-size:24px;
+
+}
+
+.overlay h1{
+
+font-size:56px;
+
+}
+
+.overlay h3{
+
+font-size:26px;
+
+}
+
+.about-intro-container{
+
+grid-template-columns:1fr;
+
+gap:40px;
+
+}
+
+.latest-container{
+
+grid-template-columns:1fr;
+
+}
+
+.contact-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.give-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.footer-container{
+
+grid-template-columns:1fr 1fr;
+
+}
+
+}
+
+/* Large Phones */
+@media (max-width:768px){
+
+/* ===========================
+MOBILE NAVIGATION
+=========================== */
+
+@media (max-width:768px){
+
+.menu-toggle{
+
+display:block;
+
+}
+
+.navbar{
+
+flex-wrap:wrap;
+
+justify-content:space-between;
+
+align-items:center;
+
+}
+
+.nav-links{
+
+display:none;
+
+flex-direction:column;
+
+width:100%;
+
+background:white;
+
+padding:20px 0;
+
+margin-top:20px;
+
+box-shadow:0 8px 18px rgba(0,0,0,.08);
+
+border-radius:12px;
+
+}
+
+.nav-links.active{
+
+display:flex;
+
+}
+
+.nav-links li{
+
+width:100%;
+
+text-align:center;
+
+}
+
+.nav-links a{
+
+display:block;
+
+padding:14px;
+
+}
+
+}
+
+.logo{
+
+flex-direction:column;
+
+text-align:center;
+
+}
+
+.overlay h1{
+
+font-size:42px;
+
+}
+
+.overlay h3{
+
+font-size:22px;
+
+}
+
+.overlay p{
+
+font-size:17px;
+
+}
+
+.hero{
+
+height:70vh;
+
+}
+
+.buttons{
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.service-cards{
+
+grid-template-columns:1fr;
+
+}
+
+.service-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.connect-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.gallery-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.footer-container{
+
+grid-template-columns:1fr;
+
+text-align:center;
+
+}
+
+.about-content h2{
+
+font-size:38px;
+
+}
+
+.latest-text h2{
+
+font-size:38px;
+
+}
+
+.give-intro h2{
+
+font-size:38px;
+
+}
+
+}
+
+/* Small Phones */
+@media (max-width:576px){
+
+.overlay h1{
+
+font-size:34px;
+
+}
+
+.overlay h3{
+
+font-size:19px;
+
+}
+
+.overlay p{
+
+font-size:15px;
+
+}
+
+.logo h2{
+
+font-size:22px;
+
+}
+
+.logo img{
+
+width:60px;
+
+height:60px;
+
+}
+
+.gold,
+.white{
+
+width:100%;
+
+text-align:center;
+
+}
+
+.whatsapp{
+
+width:55px;
+
+height:55px;
+
+font-size:28px;
+
+}
+
+}
+/* ===========================
+FOOTER COPYRIGHT
+=========================== */
+
+.copyright{
+    text-align: center;
+    color: #b8c2cc;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.developer{
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #8fa2b5;
+    letter-spacing: 0.4px;
+}
+
+.developer-name{
+    color: #D4AF37;
+    font-weight: 600;
+    margin-left: 4px;
+}
+
+.developer-name:hover{
+    color: #f2c94c;
+}
+
