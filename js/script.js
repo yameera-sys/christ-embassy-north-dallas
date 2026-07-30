@@ -6,32 +6,21 @@ menuToggle.addEventListener("click", () => {
 
     navLinks.classList.toggle("active");
 
-    if(navLinks.classList.contains("active")){
-
-        menuIcon.classList.remove("fa-bars");
-        menuIcon.classList.add("fa-times");
-
-    }else{
-
-        menuIcon.classList.remove("fa-times");
-        menuIcon.classList.add("fa-bars");
-
+    if (navLinks.classList.contains("active")) {
+        menuIcon.classList.replace("fa-bars", "fa-times");
+    } else {
+        menuIcon.classList.replace("fa-times", "fa-bars");
     }
 
-    const navItems = document.querySelectorAll(".nav-links a");
+});
 
-navItems.forEach(link => {
+document.querySelectorAll(".nav-links a").forEach(link => {
 
     link.addEventListener("click", () => {
 
         navLinks.classList.remove("active");
-
-        menuIcon.classList.remove("fa-times");
-
-        menuIcon.classList.add("fa-bars");
+        menuIcon.classList.replace("fa-times", "fa-bars");
 
     });
-
-});
 
 });
